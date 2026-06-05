@@ -72,7 +72,7 @@ export class NexusAuthClient {
         if(this.jwkCache.has(kid)){
             return this.jwkCache.get(kid);
         };
-        const jwksUrl =  this.config.jwksUri ||  `${this.config.casBaseUrl}/.well-known/jwks.json`;
+        const jwksUrl =  this.config.jwksUri ||  `${this.config.casBaseUrl}/oauth/.well-known/jwks.json`;
         const response = await fetch(jwksUrl);
 
         if(!response.ok){
