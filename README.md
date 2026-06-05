@@ -59,7 +59,7 @@ OAuth2 Authorization Code Flow with PKCE, end to end:
 ---
 
 ## Install
-//Yet not published <this line would be removed when it get publised.>
+//Yet not published ---this line would be removed when it get publised.
 ```bash
 npm install @nexus/auth-sdk 
 ```
